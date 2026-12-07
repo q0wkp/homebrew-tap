@@ -1,28 +1,28 @@
 class Zmx < Formula
   desc "Session persistence for terminal processes"
   homepage "https://github.com/lutianyu2001/zmx"
-  version "0.8.2-mod.1.1"
+  version "1.0.3-mod.1.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/lutianyu2001/zmx/releases/download/v0.8.2-mod.1.1/zmx-0.8.2-mod.1.1-macos-aarch64.tar.gz"
-      sha256 "98a3553276d2e562d02064d7c1961b91f5f7dc82eb2708e6bcf27f759b21b268"
+      url "https://github.com/lutianyu2001/zmx/releases/download/v1.0.3-mod.1.1/zmx-1.0.3-mod.1.1-macos-aarch64.tar.gz"
+      sha256 "561d3ce09a6f6bc0da4a381550a8fb832b311172b29d6e1c2483bb353432fe3b"
     end
     on_intel do
-      url "https://github.com/lutianyu2001/zmx/releases/download/v0.8.2-mod.1.1/zmx-0.8.2-mod.1.1-macos-x86_64.tar.gz"
-      sha256 "2987afb0cb53c8b8ac671aa9dd81d83be1874904a2fd5c1f0098391fb0adf1c9"
+      url "https://github.com/lutianyu2001/zmx/releases/download/v1.0.3-mod.1.1/zmx-1.0.3-mod.1.1-macos-x86_64.tar.gz"
+      sha256 "ddbc1a9eca5818533e8c4e362a1a7c8ca200ef58be9dab5e54455ba2606ea6d9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lutianyu2001/zmx/releases/download/v0.8.2-mod.1.1/zmx-0.8.2-mod.1.1-linux-aarch64.tar.gz"
-      sha256 "c0bd4da8b60aaf21a8acf4bd6920a8f061f28cc667b19c24f58b4027fee377b4"
+      url "https://github.com/lutianyu2001/zmx/releases/download/v1.0.3-mod.1.1/zmx-1.0.3-mod.1.1-linux-aarch64.tar.gz"
+      sha256 "aa13b25222746756071461ac0547c2a0afc3a72dac74043151d060a4df22f965"
     end
     on_intel do
-      url "https://github.com/lutianyu2001/zmx/releases/download/v0.8.2-mod.1.1/zmx-0.8.2-mod.1.1-linux-x86_64.tar.gz"
-      sha256 "3c45ade1d6b25956d744c8a803f94ac2e6047df0f0347e4bd02b5de6020a8c17"
+      url "https://github.com/lutianyu2001/zmx/releases/download/v1.0.3-mod.1.1/zmx-1.0.3-mod.1.1-linux-x86_64.tar.gz"
+      sha256 "2bbd93f3970bbf25c90ae0475d048e1df33b8cf09a23a213bbad25b3abda12c1"
     end
   end
 
